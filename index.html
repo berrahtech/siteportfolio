@@ -157,6 +157,8 @@ header.scrolled{background:rgba(14,14,17,.82);backdrop-filter:blur(14px);border-
 .proj-cover .proj-logo{position:relative;z-index:2;height:120px;width:120px;object-fit:contain;background:#fff;border-radius:18px;padding:12px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 .proj-cover .pattern-mini{position:absolute;inset:0;opacity:.08;background-size:120px}
 .proj-badge{position:absolute;top:14px;right:14px;background:var(--accent);color:#141414;font-size:11px;font-weight:700;padding:5px 12px;border-radius:20px;letter-spacing:.5px}
+.proj-cover .proj-badge.low{top:auto;bottom:8px;z-index:3}
+.proj-cover:has(.proj-badge.low) .proj-logo{margin-top:-28px}
 .proj-body{padding:26px;flex:1;display:flex;flex-direction:column}
 .proj-date{color:var(--accent);font-size:12.5px;font-weight:600;letter-spacing:1px}
 .proj-body h3{font-size:21px;margin:8px 0 12px}
@@ -384,7 +386,7 @@ footer p{color:var(--muted);font-size:13.5px}
     <div class="sec-head reveal"><div class="sec-tag">Réalisations</div><h2>Projets phares</h2><div class="bar"></div></div>
     <div class="proj-grid">
       <div class="proj reveal">
-        <div class="proj-cover c5"><div class="pattern-mini" id="pm5"></div><span class="proj-badge">🏆 Lauréat Orange Summer Challenge 2026</span>
+        <div class="proj-cover c5"><div class="pattern-mini" id="pm5"></div><span class="proj-badge low">🏆 Lauréat Orange Summer Challenge 2026</span>
           <img src="assets/retinascan-logo.webp" alt="Logo RetinaScan" class="proj-logo" loading="lazy">
         </div>
         <div class="proj-body">
